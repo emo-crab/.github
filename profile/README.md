@@ -16,16 +16,3 @@
 </p>
 
 <p>&nbsp;</p>
-
-<h3 align="center">📦 Projects</h3>
-
-<table align="center">
-  <tr>
-    <td align="center">⚡ <a href="https://github.com/emo-crab/asynq"><strong>asynq</strong></a><br>Simple, reliable distributed task queue<br><img src="https://img.shields.io/github/stars/emo-crab/asynq?style=flat"></td>
-    <td align="center">🔗 <a href="https://github.com/emo-crab/slinger"><strong>slinger</strong></a><br>HTTP client for security researchers<br><img src="https://img.shields.io/github/stars/emo-crab/slinger?style=flat"></td>
-  </tr>
-  <tr>
-    <td align="center">🐌 <a href="https://github.com/emo-crab/minirehs-rs"><strong>minirehs-rs</strong></a><br>Minimal REHS library<br><img src="https://img.shields.io/github/stars/emo-crab/minirehs-rs?style=flat"></td>
-    <td align="center"><a href="https://github.com/orgs/emo-crab/repositories">⭐ <strong>More repositories →</strong></a></td>
-  </tr>
-</table>
